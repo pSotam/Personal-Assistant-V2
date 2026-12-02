@@ -11,4 +11,4 @@ def speak(text): #Sempre que precisar usar fala, referencia speak("texto que vai
             stream.write(audio_array)
 
 #Test only:
-speak(str(input('O que dizer: ')))
+#speak(str(input('O que dizer: ')))
