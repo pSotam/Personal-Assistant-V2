@@ -16,4 +16,4 @@ def falar_em_memoria(texto):
             audio_array = np.frombuffer(chunk.audio_int16_bytes, dtype=np.int16)
             stream.write(audio_array)
     
-falar_em_memoria(texto="Hey, I am called A  E ther")
+falar_em_memoria(texto="Hey, I am called Uh EDERRR")
